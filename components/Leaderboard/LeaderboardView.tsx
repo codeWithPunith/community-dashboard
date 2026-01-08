@@ -56,6 +56,7 @@ interface LeaderboardViewProps {
 }
 
 // Activity type styling configuration
+//testing git config 
 const activityStyles: Record<string, {
   icon: React.ComponentType<{ className?: string }>;
   bgColor: string;
